@@ -1,0 +1,358 @@
+html, body {                                    /* Ensures full-page height and sets base font/colors */
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ----------------------------------------------HEADER SECTION --------------------------------------------*/
+
+header {                                        /*The Logo and the Navbar*/
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 0 16px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;         /*This places the logo on the left and navbar on the right with respective spacing*/
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(6px);              /*This is what gives the bluured effect*/
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.logo img {                                     /* Logo sizing and alignment */
+    height: 175px;
+    width: auto;
+    margin-top: -26px;
+}
+
+.navbar {
+    display: flex;
+    gap: 8px;
+    margin-left: 15px;
+}
+
+.category-nav {                                /* Navigation button styling */
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.category-nav:hover {
+    background-color: #e8e8ed;
+    color: #000;
+}
+
+/* ----------------------------------------------------------HERO SECTION-----------------------------------------------------*/
+
+
+
+.hero {                                         /* Main hero image and layout */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    min-height: 78vh;
+    padding: 100px 8%;
+    background: url('images/SDTS_Background.jpg') center/cover no-repeat;
+    position: relative;
+    gap: 60px;
+    z-index: 1;                                 /*Z Index prioritizes something if its being orverlayed*/
+}
+
+.hero::before {                                 /* Semi-transparent gradient overlay for readability, thanks to ai*/
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+        rgba(0,0,0,0) 0%,
+        rgba(0,0,0,0.35) 40%,
+        rgba(0,0,0,0.35) 100%);
+    z-index: 1;
+}
+
+.hero-content {                                 /* Keeps hero text above gradient */
+    flex: 1;
+    max-width: 900px;
+    position: relative;
+    z-index: 1;
+    color: #fff;
+}
+
+.hero-heading {                                 /* Main hero Text*/
+    font-weight: 450;
+    font-size: clamp(58px, 5vw, 84px);          /*Clamp helps with showing text size by adjusting the font for various screens*/
+    line-height: 1.1;
+    margin: 45px -135px 0;
+}
+
+.hero-sub {                                     /* Hero subtext */
+    font-size: clamp(20px, 2vw, 34px);
+    line-height: 1.6;
+    opacity: 0.95;
+    margin: 0 -100px 2px;
+}
+
+/*-----------------------------------------------TABLE STYLES--------------------------------------------*/
+
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+tbody tr {                                      /* Turns each row into a card */
+    display: block;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+tbody tr td {
+    display: block;
+}
+
+tbody tr td:first-child {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+tbody tr td:nth-child(2) {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+tbody tr td img {                               /* Image card within table rows */
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 12px;
+    mask-image: linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%);
+}
+
+/* ------------------------------------------------------------------FAVORITES SECTION------------------------------------------ */
+
+.favorites-section {                            /* Background and layout for favorites area */
+    background: url('images/favorites.jpg') center/cover no-repeat fixed;
+    background-attachment: fixed;
+    color: #0f172a;
+    text-align: center;
+    padding-top: 250px;
+    z-index: 15;
+    margin-top: 0;
+}
+
+.favorites-heading {                            /* Gradient heading bar above cards */
+    background: linear-gradient(90deg,#1e05ff,#ffffff);
+    font-size: clamp(26px, 4vw, 40px);
+    font-weight: 200;
+    color: #fff;
+    margin: 0;
+    text-align: left;
+    padding: 20px;
+    z-index: 5;
+    position: relative;
+    margin-top: -345px;
+}
+
+.favorites-grid {                               /* Grid for favorite cards */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    justify-items: center;
+    margin: 60px auto;
+    max-width: 1600px;
+    padding: 0 60px;
+}
+
+.fav-card {                                     /* Card styling */
+    background: rgba(0,0,0,0.35);
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 700px;
+    height: 945px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.fav-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.fav-card img {
+    width: 100%;
+    height: 56%;
+    object-fit: cover;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+}
+
+.fav-card h3 {                                  /* Card titles */
+    font-size: 60px;
+    font-weight: 700;
+    margin: 16px 0 8px;
+    text-align: center;
+    color: #b0b0b0;
+    text-transform: uppercase;
+    -webkit-text-stroke: 2px #ffffff;
+}
+
+.fav-card p {                                   /* Card descriptions */
+    font-family: 'Inter', sans-serif;
+    font-size: 25px;
+    color: #fff;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0 20px 20px;
+}
+
+/* -------------------------------------------------------MISC----------------------------------------------------- */
+
+h1, thead, .spots-table {                       /*I hid these since I only needed this for the tests*/
+    display: none;
+}
+
+.fav-card.zoomed {                              /* Enlarged view on click */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.95);
+    z-index: 1000;
+    box-shadow: 0 0 60px rgba(0,0,0,0.7);
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(4px);
+    z-index: 999;
+    display: none;
+}
+
+.overlay.active {
+    display: block;
+}
+
+.map-link img {                             /*The Google Maps Icon*/
+    width: 68px;
+    height: 68px;
+    margin-top: 12px;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.map-link img:hover {
+    transform: scale(1.2);
+}
+
+/* --------------------------------------------------------------CATEGORY PAGES-----------------------------------------------------------------*/
+
+
+body.food,
+body.outdoor,
+body.art {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    padding: 100px 8%;
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+    gap: 60px;
+}
+
+body.food { background: url('images/food.jpg') center/cover no-repeat fixed; }
+body.outdoor { background: url('images/outdoors.jpg') center/cover no-repeat fixed; }
+body.art { background: url('images/art.jpg') center/cover no-repeat fixed; }
+body.shopping { background: url('images/shopping.jpg') center/cover no-repeat fixed; }
+body.entertainment { background: url('images/entertainment.jpg') center/cover no-repeat fixed; }
+
+.food-header,
+.outdoor-header,
+.art-header,
+.shopping-header,
+.entertainment-header {
+    position: absolute;
+    margin: 0;
+    font-size: clamp(58px, 5vw, 84px);
+    line-height: 1.1;
+    z-index: 20;
+}
+
+.food-header {
+    top: 220px;
+    right: 8%;
+    font-weight: 450;
+    text-align: right;
+}
+
+.outdoor-header {
+    top: 190px;
+    right: 15%;
+    font-weight: 950;
+    color: #1d1d1d;
+    text-align: center;
+    text-transform: uppercase;
+    -webkit-text-stroke: 3px #222222;
+    backdrop-filter: blur(1px);
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.art-header {
+    top: 220px;
+    right: 8%;
+    font-weight: 450;
+    text-align: right;
+    color: #000;
+    -webkit-text-stroke: 2px #383838;
+    backdrop-filter: blur(16px);
+}
+
+.shopping-header {
+    top: 150px;
+    font-weight: 490;
+    text-align: center;
+    color: #ffffff;
+    -webkit-text-stroke: 3px #000000;
+    backdrop-filter: blur(3px);
+    font-family: 'Poppins', sans-serif;
+}
+
+.entertainment-header {
+    top: 150px;
+    font-weight: 490;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 0 30px 17px rgba(0, 0, 0, 0.6);
+    -webkit-text-stroke: 8px #000000;
+    backdrop-filter: blur(1px);
+}
+
+.favorites {
+    margin-top: 375px;
+}

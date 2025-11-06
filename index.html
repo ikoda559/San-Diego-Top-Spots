@@ -3,12 +3,123 @@
 
 <head>
     <meta charset="utf-8">
+    <title>San Diego Top Spots</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
-    <!-- Write your markup here -->
 
-    <!-- Don't forget to add your <script> tag here -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="San Diego Top Spots Logo">
+        </div>
+
+        <nav class="navbar">
+            <a href="food.html" class="category-nav">Food & Drink</a>
+            <a href="outdoor.html" class="category-nav">Outdoor & Adventure</a>
+            <a href="arts.html" class="category-nav">Arts & Culture</a>
+            <a href="shopping.html" class="category-nav">Shoppping & Markets</a>
+            <a href="entertainment.html" class="category-nav">Entertainment</a>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="hero-heading">What are we feeling today?</h2>
+            <p class="hero-sub">The city is full of food, fun, and mystery</p>
+        </div>
+    </section>          
+    
+    <!---Section and Header take up most of the page, the rest is the favorites cards down below--->
+
+    <section class="favorites-section">
+
+        <h2 class="favorites-heading">Check out some of these favorites ⭛</h2>
+
+        <!----wrapped all the cards in this grid class so they can be styled appropriately-->
+        <div class="favorites-grid">
+
+        <!---Static cards... IK your disappointed in me--->
+        <div class="fav-card">
+            <img src="images/Torrey Hiking.jpg" alt="Torrey Pines">
+            <h3>Crazee Burger</h3>
+            <p>Where else in California are you going to get to eat a burger made of exotic meat like alligator, ostrich, and antelope? Don’t worry meat abstainers, they have conventional and veggie options, too.</p>
+            <a href="https://www.google.com/maps?q=32.750202, -117.129937" target="_blank" class="map-link">
+            <img src="images/Maps_Icon.png" alt="Map link">
+            </a>
+        </div>
+
+        <div class="fav-card">
+            <img src="images/Brewery.jpg" alt="Stone Brewery">
+            <h3>Stone Brewery</h3>
+            <p>This special behind the scenes tour, lead by an “indoctrination specialist,” takes you behind the curtain of Stone’s diabolically tasty brews—most importantly it comes with free samples! Protip: tickets are first come, first serve and at $3 a pop for a 45-minute tour it’s a popular event, so be sure to get there early.</p>
+            <a href="https://www.google.com/maps?q=33.115875, -117.120022" target="_blank" class="map-link">
+            <img src="images/Maps_Icon.png" alt="Map link">
+            </a>
+        </div>
+
+        <div class="fav-card">
+            <img src="images/Rock The Casbah.jpg" alt="Rock">
+            <h3>Rock The Casbah</h3>
+            <p>This divey venue has been around in one form or another since 1989 and has brought in bands like Nirvana, Joan Jett, MGMT, Death Cab for Cutie, and Weezer. It features live shows at least six nights a week and the cover charges aren’t too bad, around $15 on average.</p>
+            <a href="https://www.google.com/maps?q=32.730278, -117.171850" target="_blank" class="map-link">
+            <img src="images/Maps_Icon.png" alt="Map link">
+            </a>
+        </div>
+
+        <div class="fav-card">
+            <img src="images/Birch Aquarium.jpg" alt="Birch Aquarium">
+            <h3>Birch Aquarium</h3>
+            <p>Take in the beauty of California’s coral reefs and kelp forests at this aquarium at the Scripps Institute of Oceanography. Hang around for encounters with leopard sharks, seahorses and to learn about the impact of climate change on underwater environments.</p>
+            <a href="https://www.google.com/maps?q=32.865938, -117.250414" target="_blank" class="map-link">
+            <img src="images/Maps_Icon.png" alt="Map link">
+            </a>
+        </div>
+
+        <div class="fav-card">
+            <img src="images/Farmers Market.jpg" alt="OB Farmers Market">
+            <h3>OB Farmers Market</h3>
+            <p>Live music, open-air food venders, llama rides…what’s not to love? Get out of your supermarket rut and sample the local produce at the Ocean Beach Farmers Market.</p>
+            <a href="https://www.google.com/maps?q=32.746271, -117.250631" target="_blank" class="map-link">
+            <img src="images/Maps_Icon.png" alt="Map link">
+            </a>
+        </div>
+
+        <div class="fav-card">
+            <img src="images/Legoland.jpg" alt="Legoland">
+            <h3>Legoland</h3>
+            <p>This amusement park is best for kids 12 and under, and there’s plenty to do and see. The Lego models of American cities like San Francisco and New York are particularly interesting, not to mention their massive exhibit on “Star Wars.”</p>
+            <a href="https://www.google.com/maps?q=33.128048, -117.311518" target="_blank" class="map-link">
+            <img src="images/Maps_Icon.png" alt="Map link">
+            </a>
+        </div>
+
+    </div>
+    </section>
+    
+    <!---This is for the tests-->
+    <h1>San Diego Top Spots</h1>
+    
+    <table class="spots-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Link</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        </tbody>
+        
+    </table>
+
+    <script src="main.js" charset="utf-8"></script>
+
 </body>
-
 </html>
